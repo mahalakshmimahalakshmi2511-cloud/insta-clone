@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon index.js",
+    "start": "node index.js",
     "dev": "nodemon index.js",
     "kill-port": "npx kill-port 8000",
     "check-port": "netstat -ano | findstr :8000",
